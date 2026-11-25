@@ -5,3 +5,4 @@ __pycache__/
 *.mod
 *.png
 *.log
+!media/*.png
