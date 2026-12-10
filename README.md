@@ -2,6 +2,9 @@
 
 Author: **PZA** · Licence: **GPLv3**
 
+> **Current version: 0.2.0** (2026-12-04) · Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3845751704
+> 0.2.0: Assassin's Rags no longer clip through Samurai Clothpants at the waist (male and female, Kenshi and Meitou).
+
 Surgical body-clipping fixes, dedicated female armour fits, and coat-overlap leg meshes for vanilla Kenshi — shipped as one `.mod` + `.mesh` pack that works natively in **both original Kenshi and Meitou**.
 
 ## Before / After Comparisons (Meitou 0.22.1)
